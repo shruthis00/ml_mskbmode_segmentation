@@ -1,0 +1,13 @@
+numpy==1.26.4
+scipy
+hdf5storage
+h5py
+ipykernel
+ipython
+jupyter
+torch
+pynrrd
+opencv-python
+torchvision
+vtk
+tkinter

@@ -1,0 +1,8 @@
+__pycache__
+slicertools/build
+slicertools/*.egg*
+iq_data_bulksave/
+iq_data_manysave/
+*.dcm
+*.mat
+/UNet/UNet_cuda_1*
