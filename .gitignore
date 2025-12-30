@@ -5,4 +5,4 @@ iq_data_bulksave/
 iq_data_manysave/
 *.dcm
 *.mat
-/UNet/UNet_cuda_1*
+!test_data/examplebmode_mat.mat
